@@ -3,11 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>بُنيان · Bunyan — التصميم المعماري بلغتك</title>
-<meta name="description" content="بُنيان: برنامج تصميم معماري بالعربية والفرنسية والإنجليزية. مخططات دقيقة، عرض ثلاثي الأبعاد، مقاطع، وتقرير كميات وتكاليف. جرّبه مجانًا 30 يومًا.">
-<meta property="og:title" content="Bunyan · بُنيان">
-<meta property="og:description" content="Architectural design in Arabic, French and English: precise plans, 3D, sections, quantities and costs.">
-<meta property="og:image" content="img/main-ar.webp">
+<title>بُنيان 2 · من المخطط إلى الواجهات والمقاطع</title>
+<meta name="description" content="بُنيان 2: ارسم المخطط، فيبني البرنامج النموذج ثلاثي الأبعاد ويُخرج الواجهات والمقاطع وملف المشروع بصيغتي PDF وDXF. بالعربية والفرنسية والإنجليزية. 30 يومًا مجانًا.">
+<link rel="canonical" href="https://wassimls.github.io/bunyan/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wassimls.github.io/bunyan/">
+<meta property="og:title" content="بُنيان 2 · Bunyan 2">
+<meta property="og:description" content="ارسم المخطط، ويُخرج بُنيان الواجهات والمقاطع وملف المشروع. 30 يومًا مجانًا.">
+<meta property="og:image" content="https://wassimls.github.io/bunyan/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon-32.png">
 <link rel="icon" type="image/svg+xml" href="img/bunyan-icon.svg">
 <link rel="preload" href="fonts/NotoKufiArabic-Bold.woff2" as="font" type="font/woff2" crossorigin>
@@ -18,15 +24,15 @@
 
 <header class="top">
   <div class="wrap top-row">
-    <a class="brand" href="#top" aria-label="Bunyan">
+    <a class="brand" href="#top" aria-label="Bunyan 2">
       <img src="img/bunyan-icon.svg" alt="" width="40" height="40">
-      <span class="brand-ar">بُنيان</span><span class="brand-lat">Bunyan</span>
+      <span class="brand-ar">بُنيان 2</span><span class="brand-lat">Bunyan 2</span>
     </a>
     <nav class="nav" aria-label="main">
       <a href="#features" data-i18n="navFeatures">الميزات</a>
       <a href="#video" data-i18n="navVideo">الفيديو</a>
-      <a href="#guides" data-i18n="navGuides">الأدلة</a>
-      <a href="#buy" data-i18n="navBuy">الشراء</a>
+      <a href="#honest" data-i18n="navHonest">بصراحة</a>
+      <a href="#buy" data-i18n="navBuy">الأسعار</a>
     </nav>
     <div class="langs" role="group" aria-label="Language">
       <button type="button" data-lang="ar" lang="ar">عربي</button>
@@ -46,84 +52,94 @@
   </svg>
   <div class="wrap hero-grid">
     <div class="hero-text">
-      <p class="eyebrow" data-i18n="eyebrow">برنامج تصميم معماري · Windows</p>
-      <h1 data-i18n="heroTitle">صمِّم بيتك بلغتك، من المخطط إلى الكميات.</h1>
-      <p class="lead" data-i18n="heroLead">بُنيان يجمع المخطط الدقيق والعرض ثلاثي الأبعاد والمقاطع وحساب الكميات والتكاليف في برنامج واحد، بواجهة عربية كاملة من اليمين إلى اليسار.</p>
+      <p class="eyebrow" data-i18n="eyebrow">للمعماريين والطلبة · Windows · نسخة ألفا</p>
+      <h1 data-i18n="heroTitle">ارسم المخطط. بُنيان يُخرج الواجهات والمقاطع.</h1>
+      <p class="lead" data-i18n="heroLead">ترسم الجدران والأبواب والنوافذ، فيبني بُنيان 2 النموذج ثلاثي الأبعاد، ومنه يُخرج ملف المشروع: مخططات وواجهات ومقاطع وجداول، بصيغتي PDF وDXF.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#download" data-i18n="ctaTrial">حمّل النسخة التجريبية · 30 يومًا مجانًا</a>
-        <a class="btn btn-ghost" href="#video" data-i18n="ctaVideo">شاهد العرض (4 دقائق)</a>
+        <a class="btn btn-primary" href="#download" data-i18n="ctaTrial">جرّبه 30 يومًا مجانًا</a>
+        <a class="btn btn-ghost" href="#video" data-i18n="ctaVideo">شاهد الفيديو (46 ثانية)</a>
       </div>
       <ul class="facts">
-        <li><b>30</b><span data-i18n="fact1">يومًا تجربة كاملة</span></li>
+        <li><b>30</b><span data-i18n="fact1">يومًا مجانًا، دون بطاقة بنكية</span></li>
         <li><b>3</b><span data-i18n="fact2">لغات: عربية، فرنسية، إنجليزية</span></li>
-        <li><b>35</b><span data-i18n="fact3">أمرًا جديدًا في بُنيان</span></li>
+        <li><b dir="ltr">1 900</b><span data-i18n="fact3">دج في السنة للطلبة</span></li>
       </ul>
     </div>
     <figure class="hero-shot">
       <div class="window">
         <div class="window-bar"><i></i><i></i><i></i></div>
-        <img data-lang-src="img/main-{lang}.webp" src="img/main-ar.webp" width="1600" height="883"
+        <img data-lang-src="img/b2-main-{lang}.webp" src="img/b2-main-ar.webp" width="1600" height="900"
              alt="" data-i18n-alt="altMain">
       </div>
-      <img class="float-card" src="img/section.webp" width="720" height="390" alt="" data-i18n-alt="altSection">
+      <img class="float-card" src="img/b2-elevations.webp" width="1400" height="990" alt="" data-i18n-alt="altElevations">
     </figure>
   </div>
 </section>
 
 <section class="band" id="features">
   <div class="wrap">
-    <h2 data-i18n="featTitle">كل ما يحتاجه مشروعك، في نافذة واحدة</h2>
-    <p class="section-lead" data-i18n="featLead">مبني على Sweet Home 3D 7.5 المجرَّب، مع أدوات جديدة صُمِّمت لطريقة عمل المهندس والمقاول عندنا.</p>
+    <h2 data-i18n="featTitle">خطّط مرة واحدة، لا مرة لكل لوحة</h2>
+    <p class="section-lead" data-i18n="featLead">المخطط والنموذج واللوحات مشروع واحد. عدّل المخطط، ثم أخرج الملف من جديد.</p>
     <div class="features">
       <article class="feature">
-        <span class="badge" data-i18n="b1">RTL</span>
-        <h3 data-i18n="f1t">واجهة عربية كاملة</h3>
-        <p data-i18n="f1d">القوائم ولوحة الخصائص والتقارير تُقرأ من اليمين إلى اليسار، مع الفرنسية والإنجليزية بنقرة.</p>
+        <span class="badge">PDF</span>
+        <h3 data-i18n="f1t">ملف مشروع كامل</h3>
+        <p data-i18n="f1d">مخططات بمقياس صحيح، وواجهات ومقاطع بأبعادها، وجداول المساحات والأبواب والنوافذ، مع إطار ومعلومات مكتبك.</p>
       </article>
       <article class="feature">
-        <span class="badge" data-i18n="b2">F8</span>
-        <h3 data-i18n="f2t">دقة برامج الكاد</h3>
-        <p data-i18n="f2d">اكتب طول الجدار بالأمتار، وثبّت الزاوية بـ F8، واستعمل الأقواس والدوائر والأعمدة من لوحة أدوات CAD.</p>
+        <span class="badge">2D → 3D</span>
+        <h3 data-i18n="f2t">التعديل في مكان واحد</h3>
+        <p data-i18n="f2d">حرّك نافذة في المخطط فيتغيّر النموذج، وتتبعه الواجهة والمقطع عند إخراج الملف.</p>
       </article>
       <article class="feature">
-        <span class="badge" data-i18n="b3">3D</span>
-        <h3 data-i18n="f3t">مقاطع حيّة في ثلاثي الأبعاد</h3>
-        <p data-i18n="f3d">ارسم خط مقطع بنقرتين فيُقطع المبنى فورًا، وصدّر المقاطع والواجهات إلى DXF.</p>
+        <span class="badge">DXF</span>
+        <h3 data-i18n="f3t">يكمل عمل أوتوكاد</h3>
+        <p data-i18n="f3d">استورد مخطط DXF وارسم فوقه، ثم صدّر المخططات والواجهات والمقاطع إلى DXF بطبقاتها.</p>
       </article>
       <article class="feature">
-        <span class="badge" data-i18n="b4">DZD · TVA</span>
-        <h3 data-i18n="f4t">الكميات والتكاليف</h3>
-        <p data-i18n="f4d">تقرير المشروع: الأثاث بالأسعار والضريبة، الكشف التقديري، جداول المساحات والأبواب والنوافذ، وتقدير أوّلي للهيكل. صدّره إلى PDF أو CSV.</p>
+        <span class="badge">3D</span>
+        <h3 data-i18n="f4t">عناصر لعمارتنا</h3>
+        <p data-i18n="f4d">مشربيات من نقوشك، وأقواس وأعمدة، وأسقف مائلة أو مسطحة بحاجز، ومطابخ على طول الجدار.</p>
       </article>
       <article class="feature">
-        <span class="badge" data-i18n="b5">DXF · DWG · IFC</span>
-        <h3 data-i18n="f5t">تبادل مع أوتوكاد وBIM</h3>
-        <p data-i18n="f5d">استيراد وتصدير DXF وDWG، تصدير IFC لبرامج BIM، وOBJ وBlender للتصيير.</p>
+        <span class="badge">1:1</span>
+        <h3 data-i18n="f5t">زيارة قبل البناء</h3>
+        <p data-i18n="f5d">تجوّل داخل المشروع على مستوى العين، وغيّر الساعة واليوم لترى الشمس والظل.</p>
       </article>
       <article class="feature">
-        <span class="badge" data-i18n="b6">OSM</span>
-        <h3 data-i18n="f6t">الموقع الحقيقي</h3>
-        <p data-i18n="f6d">استورد مباني الحيّ من OpenStreetMap، واكشف حدود القطع الأرضية من صورة جوية أو مخطط مسح.</p>
+        <span class="badge">ع · FR · EN</span>
+        <h3 data-i18n="f6t">عربي من الأساس</h3>
+        <p data-i18n="f6d">واجهة كاملة من اليمين إلى اليسار، والفرنسية والإنجليزية بنقرة واحدة.</p>
       </article>
     </div>
   </div>
 </section>
 
 <section class="showcase">
-  <div class="wrap showcase-grid">
-    <figure class="frame">
-      <img data-lang-src="img/report-{lang}.webp" src="img/report-ar.webp" width="1200" height="789" alt="" data-i18n-alt="altReport" loading="lazy">
-      <figcaption data-i18n="capReport">تقرير المشروع: كل خلية قابلة للتعديل.</figcaption>
-    </figure>
-    <div class="stack">
+  <div class="wrap">
+    <h2 data-i18n="showTitle">من مشروع تجريبي واحد</h2>
+    <p class="section-lead" data-i18n="showLead">مدرسة ابتدائية من 25 قسمًا، أنجزناها لاختبار بُنيان 2. هذه اللوحات خرجت من البرنامج.</p>
+    <div class="showcase-grid">
       <figure class="frame">
-        <img src="img/osm.webp" width="1000" height="614" alt="" data-i18n-alt="altOsm" loading="lazy">
-        <figcaption data-i18n="capOsm">حيّ مستورد من OpenStreetMap.</figcaption>
+        <img src="img/b2-sections.webp" width="1400" height="990" alt="" data-i18n-alt="altSections" loading="lazy">
+        <figcaption data-i18n="capSections">لوحة المقاطع A-301، بالمناسيب والأبعاد.</figcaption>
       </figure>
-      <figure class="frame">
-        <img src="img/visit.webp" width="886" height="462" alt="" data-i18n-alt="altVisit" loading="lazy">
-        <figcaption data-i18n="capVisit">الزيارة الافتراضية بعيني زائر.</figcaption>
-      </figure>
+      <div class="stack">
+        <figure class="frame">
+          <img src="img/b2-plan.webp" width="1400" height="990" alt="" data-i18n-alt="altPlan" loading="lazy">
+          <figcaption data-i18n="capPlan">لوحة المخطط A-101.</figcaption>
+        </figure>
+        <div class="pair">
+          <figure class="frame">
+            <img src="img/b2-kitchen.webp" width="520" height="400" alt="" data-i18n-alt="altKitchen" loading="lazy">
+            <figcaption data-i18n="capKitchen">مطبخ على طول جدار.</figcaption>
+          </figure>
+          <figure class="frame">
+            <img src="img/b2-arches.webp" width="630" height="485" alt="" data-i18n-alt="altArches" loading="lazy">
+            <figcaption data-i18n="capArches">أقواس.</figcaption>
+          </figure>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -131,25 +147,37 @@
 <section class="band band-dark" id="video">
   <div class="wrap video-grid">
     <div>
-      <h2 data-i18n="videoTitle">شاهد بُنيان يعمل</h2>
-      <p data-i18n="videoLead">أربع دقائق مع مستخدم حقيقي: رسم الجدران، الأثاث، العرض ثلاثي الأبعاد، المقاطع، وتقرير الكميات. الشرح بالعربية.</p>
+      <h2 data-i18n="videoTitle">بُنيان 2 في 46 ثانية</h2>
+      <p data-i18n="videoLead">من الخط الأول إلى اللوحة الأخيرة. التعليق بالإنجليزية مع ترجمة عربية.</p>
     </div>
-    <video controls preload="none" poster="media/poster.jpg" width="1280" height="720">
-      <source src="media/bunyan-ar.mp4" type="video/mp4">
+    <video id="demo" src="media/bunyan2-ar.mp4" controls playsinline preload="none" poster="media/poster2.jpg" width="1280" height="720">
     </video>
+  </div>
+</section>
+
+<section class="band band-sand" id="honest">
+  <div class="wrap">
+    <h2 data-i18n="honestTitle">ما يجب أن تعرفه قبل أن تجرّب</h2>
+    <p class="section-lead" data-i18n="honestLead">بُنيان 2 ما زال نسخة ألفا. نفضّل أن تعرف حدوده منّا.</p>
+    <ul class="checks honest">
+      <li data-i18n="h1">قد تصادف أخطاء. احتفظ بنسخة احتياطية من مشاريعك، وابدأ بمشروع صغير.</li>
+      <li data-i18n="h2">راجع كل لوحة قبل تسليمها. بُنيان يُخرج الرسم، والمسؤولية تبقى للمعماري.</li>
+      <li data-i18n="h3">ملف رخصة البناء يحتاج إضافتك: مخطط الموقع مثلًا تكمله بنفسك.</li>
+      <li data-i18n="h4">ملفات DWG تحتاج برنامج ODA File Converter المجاني. أما DXF فيعمل مباشرة.</li>
+      <li data-i18n="h5">لا يوجد تصدير IFC بعد. إن كان عملك كله BIM، فابقَ على أداتك الحالية.</li>
+    </ul>
   </div>
 </section>
 
 <section class="band" id="download">
   <div class="wrap form-grid">
     <div>
-      <h2 data-i18n="dlTitle">جرّب بُنيان 30 يومًا مجانًا</h2>
-      <p data-i18n="dlLead">كل الميزات، دون بطاقة بنكية. سجّل اسمك وبريدك فيظهر رابط التحميل مباشرة.</p>
+      <h2 data-i18n="dlTitle">جرّب بُنيان 2 على مشروعك</h2>
+      <p data-i18n="dlLead">30 يومًا بكل الميزات، دون بطاقة بنكية.</p>
       <ul class="checks">
-        <li data-i18n="dl1">Windows 10 أو 11 (64 بت)، حوالي 95 ميغابايت</li>
-        <li data-i18n="dl2">عند أول تشغيل اختر «ابدأ الفترة التجريبية المجانية»</li>
-        <li data-i18n="dl3">في نهاية التجربة يُقفل البرنامج حتى تفعيل مفتاح، وتبقى مشاريعك على جهازك</li>
-        <li data-i18n="dl4">التحديثات تصل من داخل البرنامج</li>
+        <li data-i18n="dl1">Windows 10 أو 11 (64 بت)، وذاكرة 8 غيغابايت على الأقل</li>
+        <li data-i18n="dl2">حجم التحميل حوالي 210 ميغابايت، ويحتاج 2 غيغابايت من المساحة الفارغة</li>
+        <li data-i18n="dl3">بعد التجربة يُقفل البرنامج حتى تفعيل مفتاح، وتبقى مشاريعك على جهازك</li>
       </ul>
     </div>
     <form class="card form" id="signup" novalidate>
@@ -165,26 +193,56 @@
   </div>
 </section>
 
-<section class="band band-sand" id="guides">
+<section class="band band-sand" id="buy">
   <div class="wrap">
-    <h2 data-i18n="guidesTitle">أدلة المستخدم</h2>
-    <p class="section-lead" data-i18n="guidesLead">جولة في الواجهة، درس من الألف إلى الياء، كل الأوامر قائمةً قائمة، والجديد في بُنيان. 15 صفحة بصور البرنامج الحقيقية.</p>
-    <div class="guides">
-      <a class="guide" href="media/bunyan-guide-ar.pdf" lang="ar"><b>دليل المستخدم</b><span>العربية · PDF · 1.9 MB</span></a>
-      <a class="guide" href="media/bunyan-guide-fr.pdf" lang="fr"><b>Guide de l'utilisateur</b><span>Français · PDF · 1.7 MB</span></a>
-      <a class="guide" href="media/bunyan-guide-en.pdf" lang="en"><b>User Guide</b><span>English · PDF · 1.7 MB</span></a>
+    <h2 data-i18n="priceTitle">أسعار بالدينار، معلنة للجميع</h2>
+    <p class="section-lead" data-i18n="priceLead">كل الباقات فيها الميزات نفسها. الفرق في نوع الاستعمال وعدد الأجهزة.</p>
+    <div class="plans">
+      <article class="plan">
+        <h3 data-i18n="pStudentn">طالب</h3>
+        <p class="who" data-i18n="pStudentw">لطلبة العمارة والتصميم، ببطاقة الطالب</p>
+        <p class="price"><b dir="ltr">1 900</b> <span data-i18n="perYear">دج / سنة</span></p>
+        <ul class="checks">
+          <li data-i18n="pS1">جهاز واحد</li>
+          <li data-i18n="pS2">استعمال دراسي</li>
+        </ul>
+        <a class="btn btn-ghost" href="#order" data-plan="pStudent" data-i18n="choose">اختر هذه الباقة</a>
+      </article>
+      <article class="plan plan-main">
+        <span class="badge" data-i18n="pTag">لأغلب المعماريين</span>
+        <h3 data-i18n="pSolon">معماري مستقل</h3>
+        <p class="who" data-i18n="pSolow">لمن يعمل وحده أو في بداية الطريق</p>
+        <p class="price"><b dir="ltr">4 900</b> <span data-i18n="perYear">دج / سنة</span></p>
+        <ul class="checks">
+          <li data-i18n="pI1">جهاز واحد، ويمكن نقل الترخيص</li>
+          <li data-i18n="pI2">استعمال مهني</li>
+          <li data-i18n="pI3">أو 12000 دج مرة واحدة للإصدار 2، دون تجديد</li>
+        </ul>
+        <a class="btn btn-primary" href="#order" data-plan="pSolo" data-i18n="choose">اختر هذه الباقة</a>
+      </article>
+      <article class="plan">
+        <h3 data-i18n="pOfficen">مكتب</h3>
+        <p class="who" data-i18n="pOfficew">لمكاتب الدراسات الصغيرة</p>
+        <p class="price"><b dir="ltr">12 900</b> <span data-i18n="perYear">دج / سنة</span></p>
+        <ul class="checks">
+          <li data-i18n="pO1">ثلاثة أجهزة</li>
+          <li data-i18n="pO2">استعمال مهني</li>
+        </ul>
+        <a class="btn btn-ghost" href="#order" data-plan="pOffice" data-i18n="choose">اختر هذه الباقة</a>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="band" id="buy">
+<section class="band" id="order">
   <div class="wrap form-grid">
     <div>
-      <h2 data-i18n="buyTitle">اشترِ ترخيصًا أو اطرح سؤالًا</h2>
-      <p data-i18n="buyLead">أخبرنا بعدد الأجهزة ونوع استعمالك (مكتب دراسات، مقاولة، طالب، فرد)، فنرسل لك العرض ومفتاح التفعيل. الترخيص الواحد يُفعَّل على جهاز واحد، ويمكن نقله إلى جهاز آخر.</p>
+      <h2 data-i18n="buyTitle">اطلب ترخيصك أو اسألنا</h2>
+      <p data-i18n="buyLead">أرسل طلبك، فنراسلك للاتفاق على طريقة الدفع، ثم نرسل لك مفتاح التفعيل.</p>
       <ul class="checks">
-        <li data-i18n="buy1">الدفع والتفعيل مع المطوّرين مباشرة</li>
-        <li data-i18n="buy2">مفتاح التفعيل يحوّل نسختك التجريبية إلى كاملة دون إعادة تثبيت</li>
+        <li data-i18n="buy1">تتعامل مع المطوّرين مباشرة</li>
+        <li data-i18n="buy2">المفتاح يحوّل نسختك التجريبية إلى كاملة دون إعادة تثبيت</li>
+        <li data-i18n="buy3">جرّب أولًا، ولا تدفع إلا إذا أفادك</li>
       </ul>
     </div>
     <form class="card form" id="contact" novalidate>
@@ -195,8 +253,13 @@
       <label><span data-i18n="name">الاسم</span><input name="name" autocomplete="name" required maxlength="80"></label>
       <label><span data-i18n="email">البريد الإلكتروني</span><input name="email" type="email" autocomplete="email" dir="ltr" required maxlength="120"></label>
       <label><span data-i18n="phone">الهاتف (اختياري)</span><input name="phone" type="tel" autocomplete="tel" dir="ltr" maxlength="30"></label>
-      <label><span data-i18n="computers">عدد الأجهزة</span><input name="computers" type="number" min="1" max="500" value="1" dir="ltr"></label>
-      <label><span data-i18n="message">رسالتك</span><textarea name="message" rows="4" required maxlength="1800"></textarea></label>
+      <label class="buy-only"><span data-i18n="plan">الباقة</span><select name="plan">
+        <option value="pStudent" data-i18n="oStudent">طالب: 1900 دج في السنة</option>
+        <option value="pSolo" data-i18n="oSolo" selected>معماري مستقل: 4900 دج في السنة</option>
+        <option value="pOnce" data-i18n="oOnce">معماري مستقل: 12000 دج مرة واحدة</option>
+        <option value="pOffice" data-i18n="oOffice">مكتب، 3 أجهزة: 12900 دج في السنة</option>
+      </select></label>
+      <label><span data-i18n="message">رسالتك (اختيارية عند الشراء)</span><textarea name="message" rows="4" maxlength="1800"></textarea></label>
       <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
       <button class="btn btn-primary" type="submit" data-i18n="send">إرسال</button>
       <p class="status" role="status" aria-live="polite"></p>
@@ -209,9 +272,13 @@
   <div class="wrap foot-grid">
     <div class="foot-brand">
       <img src="img/bunyan-icon.svg" alt="" width="48" height="48">
-      <p><b>بُنيان · Bunyan</b><br><span data-i18n="devs">عبد المؤمن دغبوش · وسيم لعويسي</span></p>
+      <p><b>بُنيان 2 · Bunyan 2</b><br><span data-i18n="devs">عبد المؤمن دغبوش · وسيم لعويسي</span></p>
     </div>
-    <p class="gpl" data-i18n="gpl">بُنيان مبني على Sweet Home 3D 7.5 من eTeks (إيمانويل بويباري) وموزَّع وفق رخصة GPL. الشيفرة المصدرية متاحة عند الطلب لكل من يستلم البرنامج.</p>
+    <div class="gpl">
+      <p data-i18n="credits">يعتمد بُنيان 2 على مكوّنات مفتوحة المصدر من 3D New Era AI (رخصة MIT أو Apache 2.0)، ونماذج Poly Haven وخامات ambientCG (CC0).</p>
+      <p id="guides"><span data-i18n="old">تستعمل بُنيان 7.5؟ هو مبني على Sweet Home 3D من eTeks وموزَّع وفق رخصة GPL، وشيفرته متاحة عند الطلب. أدلته:</span>
+        <a href="media/bunyan-guide-ar.pdf" lang="ar">العربية</a> · <a href="media/bunyan-guide-fr.pdf" lang="fr">Français</a> · <a href="media/bunyan-guide-en.pdf" lang="en">English</a></p>
+    </div>
     <p class="copy">© 2026 Bunyan</p>
   </div>
 </footer>

@@ -6,99 +6,225 @@
 
   var T = {
     fr: {
-      skip: 'Aller au contenu', navFeatures: 'Fonctions', navVideo: 'Vidéo', navGuides: 'Guides', navBuy: 'Acheter',
-      ctaShort: 'Essai gratuit', eyebrow: 'Logiciel de conception architecturale · Windows',
-      heroTitle: 'Concevez dans votre langue, du plan au métré.',
-      heroLead: 'Bunyan réunit le plan précis, la 3D, les coupes et le calcul des quantités et des coûts dans un seul logiciel, en arabe, en français et en anglais.',
-      ctaTrial: 'Télécharger l’essai · 30 jours gratuits', ctaVideo: 'Voir la démo (4 min)',
-      fact1: 'jours d’essai complet', fact2: 'langues : arabe, français, anglais', fact3: 'nouvelles commandes dans Bunyan',
-      altMain: 'Fenêtre principale de Bunyan : plan d’une maison et vue 3D', altSection: 'Coupe 3D d’une maison dans Bunyan',
-      featTitle: 'Tout votre projet, dans une seule fenêtre',
-      featLead: 'Construit sur Sweet Home 3D 7.5, éprouvé, avec de nouveaux outils pensés pour le travail des architectes, ingénieurs et entrepreneurs.',
-      f1t: 'Interface arabe complète', f1d: 'Menus, panneau de propriétés et rapports de droite à gauche, avec le français et l’anglais en un clic.',
-      f2t: 'La précision d’un logiciel de CAO', f2d: 'Tapez la longueur d’un mur en mètres, bloquez l’angle avec F8, dessinez arcs, cercles et poteaux depuis la barre CAO.',
-      f3t: 'Coupes vivantes en 3D', f3d: 'Tracez une ligne de coupe en deux clics et le bâtiment est coupé aussitôt. Exportez coupes et façades en DXF.',
-      f4t: 'Quantités et coûts', f4d: 'Rapport de projet : mobilier avec prix et TVA, devis estimatif, surfaces, portes et fenêtres, prédimensionnement de la structure. Export PDF ou CSV.',
-      f5t: 'Échange avec AutoCAD et le BIM', f5d: 'Import et export DXF et DWG, export IFC pour les logiciels BIM, OBJ et Blender pour le rendu.',
-      f6t: 'Le vrai terrain', f6d: 'Importez les bâtiments du quartier depuis OpenStreetMap et détectez les limites des parcelles sur une photo aérienne ou un plan de géomètre.',
-      altReport: 'Rapport de projet de Bunyan avec quantités et coûts', capReport: 'Rapport de projet : chaque cellule est modifiable.',
-      altOsm: 'Quartier importé d’OpenStreetMap en 3D', capOsm: 'Un quartier importé d’OpenStreetMap.',
-      altVisit: 'Visite virtuelle d’un séjour', capVisit: 'La visite virtuelle, à hauteur d’yeux.',
-      videoTitle: 'Bunyan en action',
-      videoLead: 'Quatre minutes avec un vrai utilisateur : murs, mobilier, 3D, coupes et métré. Commentaire en arabe.',
-      dlTitle: 'Essayez Bunyan gratuitement pendant 30 jours',
-      dlLead: 'Toutes les fonctions, sans carte bancaire. Indiquez votre nom et votre e-mail : le lien de téléchargement apparaît aussitôt.',
-      dl1: 'Windows 10 ou 11 (64 bits), environ 95 Mo', dl2: 'Au premier lancement, choisissez « Commencer l’essai gratuit »',
-      dl3: 'À la fin de l’essai, le logiciel se bloque jusqu’à l’activation d’une clé ; vos projets restent sur votre ordinateur',
-      dl4: 'Les mises à jour arrivent depuis le logiciel',
-      name: 'Nom', email: 'E-mail', phone: 'Téléphone (facultatif)',
+      skip: 'Aller au contenu',
+      navFeatures: 'Fonctions',
+      navVideo: 'Vidéo',
+      navHonest: 'En toute franchise',
+      navBuy: 'Tarifs',
+      ctaShort: 'Essai gratuit',
+      eyebrow: 'Pour architectes et étudiants · Windows · version alpha',
+      heroTitle: 'Dessinez le plan. Bunyan sort les façades et les coupes.',
+      heroLead: 'Vous dessinez les murs, les portes et les fenêtres. Bunyan 2 construit la maquette 3D et en tire le dossier : plans, façades, coupes et tableaux, en PDF et en DXF.',
+      ctaTrial: 'Essayer 30 jours gratuitement',
+      ctaVideo: 'Voir la vidéo (46 s)',
+      fact1: 'jours gratuits, sans carte bancaire',
+      fact2: 'langues : arabe, français, anglais',
+      fact3: 'DA par an pour les étudiants',
+      altMain: 'Fenêtre de Bunyan 2 : maquette 3D d’une école',
+      altElevations: 'Planche de façades sortie de Bunyan 2',
+      altSections: 'Planche de coupes avec niveaux et cotes',
+      altPlan: 'Planche du plan avec cartouche',
+      altKitchen: 'Cuisine en 3D',
+      altArches: 'Arcs en 3D',
+      featTitle: 'Dessinez une fois, pas une fois par planche',
+      featLead: 'Le plan, la maquette et les planches forment un seul projet. Modifiez le plan, puis ressortez le dossier.',
+      f1t: 'Un dossier complet',
+      f1d: 'Plans à l’échelle, façades et coupes cotées, tableaux des surfaces, des portes et des fenêtres, avec le cartouche de votre bureau.',
+      f2t: 'Une seule modification',
+      f2d: 'Déplacez une fenêtre sur le plan : la maquette change, et la façade et la coupe suivent quand vous ressortez le dossier.',
+      f3t: 'Complète AutoCAD',
+      f3d: 'Importez un plan DXF et dessinez dessus, puis exportez plans, façades et coupes en DXF avec leurs calques.',
+      f4t: 'Des éléments de chez nous',
+      f4d: 'Moucharabiehs à partir de vos motifs, arcs et colonnes, toitures en pente ou terrasses avec acrotère, cuisines le long d’un mur.',
+      f5t: 'Visitez avant de construire',
+      f5d: 'Parcourez le projet à hauteur d’yeux et changez l’heure et le jour pour voir le soleil et les ombres.',
+      f6t: 'Pensé d’abord en arabe',
+      f6d: 'Interface complète de droite à gauche, avec le français et l’anglais en un clic.',
+      showTitle: 'Tiré d’un seul projet d’essai',
+      showLead: 'Une école primaire de 25 classes, réalisée pour tester Bunyan 2. Ces planches sortent du logiciel.',
+      capSections: 'Planche de coupes A-301, avec niveaux et cotes.',
+      capPlan: 'Planche du plan A-101.',
+      capKitchen: 'Cuisine le long d’un mur.',
+      capArches: 'Arcs.',
+      videoTitle: 'Bunyan 2 en 46 secondes',
+      videoLead: 'De la première ligne à la dernière planche. Commentaire en anglais.',
+      honestTitle: 'À savoir avant d’essayer',
+      honestLead: 'Bunyan 2 est encore en version alpha. Nous préférons vous en donner les limites nous-mêmes.',
+      h1: 'Vous pouvez rencontrer des bugs. Gardez une copie de vos projets et commencez par un petit projet.',
+      h2: 'Vérifiez chaque planche avant de la remettre. Bunyan sort le dessin, la responsabilité reste celle de l’architecte.',
+      h3: 'Le dossier de permis de construire demande votre travail : le plan de situation, par exemple, est à compléter.',
+      h4: 'Les fichiers DWG demandent le logiciel gratuit ODA File Converter. Le DXF fonctionne directement.',
+      h5: 'Pas encore d’export IFC. Si tout votre travail est en BIM, gardez votre outil actuel.',
+      dlTitle: 'Essayez Bunyan 2 sur votre projet',
+      dlLead: '30 jours avec toutes les fonctions, sans carte bancaire.',
+      dl1: 'Windows 10 ou 11 (64 bits), 8 Go de mémoire au minimum',
+      dl2: 'Téléchargement d’environ 210 Mo, 2 Go d’espace libre',
+      dl3: 'Après l’essai, le logiciel se bloque jusqu’à l’activation d’une clé ; vos projets restent sur votre ordinateur',
+      name: 'Nom',
+      email: 'E-mail',
+      phone: 'Téléphone (facultatif)',
       privacy: 'Votre nom et votre e-mail sont conservés sur le serveur de licences de Bunyan, uniquement pour vous contacter au sujet du logiciel, et ne sont partagés avec personne.',
       dlButton: 'Obtenir le lien de téléchargement',
-      guidesTitle: 'Guides de l’utilisateur',
-      guidesLead: 'Visite de l’interface, un tutoriel de A à Z, toutes les commandes menu par menu et les nouveautés de Bunyan. 15 pages avec les vraies images du logiciel.',
-      buyTitle: 'Acheter une licence ou poser une question',
-      buyLead: 'Indiquez le nombre d’ordinateurs et votre usage (bureau d’études, entreprise, étudiant, particulier) : nous vous envoyons l’offre et la clé d’activation. Une licence s’active sur un ordinateur et peut être transférée sur un autre.',
-      buy1: 'Paiement et activation directement avec les développeurs', buy2: 'La clé transforme votre version d’essai en version complète, sans réinstaller',
-      kindBuy: 'Acheter une licence', kindContact: 'Question ou suggestion', computers: 'Nombre d’ordinateurs', message: 'Votre message', send: 'Envoyer',
+      priceTitle: 'Des prix en dinars, affichés pour tous',
+      priceLead: 'Toutes les formules ont les mêmes fonctions. Seuls changent l’usage et le nombre d’ordinateurs.',
+      perYear: 'DA / an',
+      pTag: 'Pour la plupart des architectes',
+      choose: 'Choisir cette formule',
+      pStudentn: 'Étudiant',
+      pStudentw: 'Étudiants en architecture et en design, avec la carte d’étudiant',
+      pS1: 'Un ordinateur',
+      pS2: 'Usage pour les études',
+      pSolon: 'Architecte indépendant',
+      pSolow: 'Pour qui travaille seul ou débute',
+      pI1: 'Un ordinateur, licence transférable',
+      pI2: 'Usage professionnel',
+      pI3: 'Ou 12 000 DA une seule fois pour la version 2, sans renouvellement',
+      pOfficen: 'Bureau',
+      pOfficew: 'Pour les petits bureaux d’études',
+      pO1: 'Trois ordinateurs',
+      pO2: 'Usage professionnel',
+      buyTitle: 'Commander une licence ou poser une question',
+      buyLead: 'Envoyez votre demande : nous vous écrivons pour convenir du paiement, puis nous vous envoyons la clé d’activation.',
+      buy1: 'Vous parlez directement aux développeurs',
+      buy2: 'La clé transforme votre version d’essai en version complète, sans réinstaller',
+      buy3: 'Essayez d’abord, ne payez que si cela vous sert',
+      kindBuy: 'Acheter une licence',
+      kindContact: 'Question ou suggestion',
+      plan: 'Formule',
+      oStudent: 'Étudiant : 1 900 DA par an',
+      oSolo: 'Indépendant : 4 900 DA par an',
+      oOnce: 'Indépendant : 12 000 DA une seule fois',
+      oOffice: 'Bureau, 3 ordinateurs : 12 900 DA par an',
+      message: 'Votre message (facultatif pour un achat)',
+      send: 'Envoyer',
       devs: 'Abdelmoumen Deghbouche · Wassim Laouissi',
-      gpl: 'Bunyan est basé sur Sweet Home 3D 7.5 d’eTeks (Emmanuel Puybaret) et distribué sous licence GPL. Le code source est disponible sur demande pour toute personne qui reçoit le logiciel.',
-      sending: 'Envoi…', required: 'Indiquez votre nom et une adresse e-mail valide.', requiredMsg: 'Indiquez votre nom, une adresse e-mail valide et votre message.',
-      rate: 'Trop de demandes depuis cette connexion. Réessayez dans une heure.', network: 'Le serveur ne répond pas. Vérifiez votre connexion et réessayez.',
-      ready: 'Merci ! Votre lien de téléchargement est valable 24 heures.', noRelease: 'Merci ! Le téléchargement n’est pas encore disponible : nous vous écrirons.',
-      download: 'Télécharger Bunyan %v (%s Mo)', sent: 'Merci, votre message est envoyé. Nous vous répondons par e-mail.',
-      title: 'Bunyan · Conception architecturale dans votre langue'
+      credits: 'Bunyan 2 utilise des composants libres de 3D New Era AI (licence MIT ou Apache 2.0), des modèles Poly Haven et des matériaux ambientCG (CC0).',
+      old: 'Vous utilisez Bunyan 7.5 ? Il est basé sur Sweet Home 3D d’eTeks et distribué sous licence GPL ; son code source est disponible sur demande. Ses guides :',
+      sending: 'Envoi…',
+      required: 'Indiquez votre nom et une adresse e-mail valide.',
+      requiredMsg: 'Indiquez votre nom, une adresse e-mail valide et votre message.',
+      rate: 'Trop de demandes depuis cette connexion. Réessayez dans une heure.',
+      network: 'Le serveur ne répond pas. Vérifiez votre connexion et réessayez.',
+      ready: 'Merci ! Votre lien de téléchargement est valable 24 heures.',
+      noRelease: 'Merci, vous êtes inscrit. Nous préparons l’installateur de Bunyan 2 et vous enverrons le lien par e-mail.',
+      download: 'Télécharger Bunyan %v (%s Mo)',
+      sent: 'Merci, votre message est envoyé. Nous vous répondons par e-mail.',
+      title: 'Bunyan 2 · Du plan aux façades et aux coupes'
     },
     en: {
-      skip: 'Skip to content', navFeatures: 'Features', navVideo: 'Video', navGuides: 'Guides', navBuy: 'Buy',
-      ctaShort: 'Free trial', eyebrow: 'Architectural design software · Windows',
-      heroTitle: 'Design in your language, from plan to quantities.',
-      heroLead: 'Bunyan brings precise plans, 3D, sections and quantity and cost estimates together in one program, in Arabic, French and English.',
-      ctaTrial: 'Download the trial · 30 days free', ctaVideo: 'Watch the demo (4 min)',
-      fact1: 'days of full trial', fact2: 'languages: Arabic, French, English', fact3: 'new commands in Bunyan',
-      altMain: 'Bunyan main window: plan of a house and 3D view', altSection: '3D section of a house in Bunyan',
-      featTitle: 'Your whole project, in one window',
-      featLead: 'Built on the proven Sweet Home 3D 7.5, with new tools designed for the way architects, engineers and contractors work.',
-      f1t: 'Full Arabic interface', f1d: 'Menus, properties panel and reports read right to left, with French and English one click away.',
-      f2t: 'CAD precision', f2d: 'Type a wall length in meters, lock the angle with F8, draw arcs, circles and columns from the CAD toolbar.',
-      f3t: 'Live 3D sections', f3d: 'Draw a section line with two clicks and the building is cut at once. Export sections and elevations to DXF.',
-      f4t: 'Quantities and costs', f4d: 'Project report: furniture with prices and VAT, cost estimate, areas, doors and windows, preliminary structure sizing. Export to PDF or CSV.',
-      f5t: 'Works with AutoCAD and BIM', f5d: 'DXF and DWG import and export, IFC export for BIM software, OBJ and Blender for rendering.',
-      f6t: 'The real site', f6d: 'Import the buildings of the neighborhood from OpenStreetMap and detect plot boundaries on an aerial photo or a survey plan.',
-      altReport: 'Bunyan project report with quantities and costs', capReport: 'Project report: every cell can be edited.',
-      altOsm: 'Neighborhood imported from OpenStreetMap in 3D', capOsm: 'A neighborhood imported from OpenStreetMap.',
-      altVisit: 'Virtual visit of a living room', capVisit: 'The virtual visit, at eye level.',
-      videoTitle: 'See Bunyan at work',
-      videoLead: 'Four minutes with a real user: walls, furniture, 3D, sections and the bill of quantities. Narration in Arabic.',
-      dlTitle: 'Try Bunyan free for 30 days',
-      dlLead: 'Every feature, no credit card. Enter your name and email and the download link appears right away.',
-      dl1: 'Windows 10 or 11 (64-bit), about 95 MB', dl2: 'At first start, choose “Start the free trial”',
-      dl3: 'When the trial ends, Bunyan locks until a key is activated; your projects stay on your computer',
-      dl4: 'Updates arrive from inside the program',
-      name: 'Name', email: 'Email', phone: 'Phone (optional)',
+      skip: 'Skip to content',
+      navFeatures: 'Features',
+      navVideo: 'Video',
+      navHonest: 'Honestly',
+      navBuy: 'Pricing',
+      ctaShort: 'Free trial',
+      eyebrow: 'For architects and students · Windows · alpha version',
+      heroTitle: 'Draw the plan. Bunyan produces the elevations and sections.',
+      heroLead: 'You draw the walls, doors and windows. Bunyan 2 builds the 3D model and takes the drawing set from it: plans, elevations, sections and schedules, in PDF and DXF.',
+      ctaTrial: 'Try it free for 30 days',
+      ctaVideo: 'Watch the video (46 s)',
+      fact1: 'days free, no credit card',
+      fact2: 'languages: Arabic, French, English',
+      fact3: 'DZD a year for students',
+      altMain: 'Bunyan 2 window: 3D model of a school',
+      altElevations: 'Elevation sheet produced by Bunyan 2',
+      altSections: 'Section sheet with levels and dimensions',
+      altPlan: 'Plan sheet with title block',
+      altKitchen: 'Kitchen in 3D',
+      altArches: 'Arches in 3D',
+      featTitle: 'Draw once, not once per sheet',
+      featLead: 'The plan, the model and the sheets are one project. Change the plan, then produce the set again.',
+      f1t: 'A complete drawing set',
+      f1d: 'Plans to scale, dimensioned elevations and sections, schedules of areas, doors and windows, with your office’s title block.',
+      f2t: 'Change it in one place',
+      f2d: 'Move a window on the plan and the model changes. The elevation and section follow when you produce the set.',
+      f3t: 'Works alongside AutoCAD',
+      f3d: 'Import a DXF plan and draw over it, then export plans, elevations and sections to DXF with their layers.',
+      f4t: 'Elements for our architecture',
+      f4d: 'Mashrabiyas from your own patterns, arches and columns, pitched roofs or flat roofs with a parapet, kitchens along a wall.',
+      f5t: 'Visit before you build',
+      f5d: 'Walk through the project at eye level, and change the hour and day to see sun and shade.',
+      f6t: 'Arabic from the start',
+      f6d: 'A full right-to-left interface, with French and English one click away.',
+      showTitle: 'From a single test project',
+      showLead: 'A 25-classroom primary school we made to test Bunyan 2. These sheets came out of the program.',
+      capSections: 'Section sheet A-301, with levels and dimensions.',
+      capPlan: 'Plan sheet A-101.',
+      capKitchen: 'A kitchen along a wall.',
+      capArches: 'Arches.',
+      videoTitle: 'Bunyan 2 in 46 seconds',
+      videoLead: 'From the first line to the final sheet.',
+      honestTitle: 'What to know before you try it',
+      honestLead: 'Bunyan 2 is still an alpha version. We would rather tell you its limits ourselves.',
+      h1: 'You may run into bugs. Keep a backup of your projects and start with a small one.',
+      h2: 'Check every sheet before you hand it over. Bunyan produces the drawing; the responsibility stays with the architect.',
+      h3: 'A building permit file needs your input: the location plan, for example, is yours to complete.',
+      h4: 'DWG files need the free ODA File Converter. DXF works directly.',
+      h5: 'There is no IFC export yet. If all your work is BIM, keep your current tool.',
+      dlTitle: 'Try Bunyan 2 on your own project',
+      dlLead: '30 days with every feature, no credit card.',
+      dl1: 'Windows 10 or 11 (64-bit), at least 8 GB of memory',
+      dl2: 'About 210 MB to download, 2 GB of free space',
+      dl3: 'After the trial, the program locks until a key is activated; your projects stay on your computer',
+      name: 'Name',
+      email: 'Email',
+      phone: 'Phone (optional)',
       privacy: 'Your name and email are kept on the Bunyan license server, only to contact you about the program, and are shared with no one.',
       dlButton: 'Get the download link',
-      guidesTitle: 'User guides',
-      guidesLead: 'A tour of the interface, a tutorial from A to Z, every command menu by menu, and what is new in Bunyan. 15 pages with real screenshots.',
-      buyTitle: 'Buy a license or ask a question',
-      buyLead: 'Tell us how many computers and how you use it (design office, contractor, student, individual), and we send you the offer and the activation key. A license activates on one computer and can be moved to another.',
-      buy1: 'Payment and activation directly with the developers', buy2: 'The key turns your trial into the full version, no reinstall',
-      kindBuy: 'Buy a license', kindContact: 'Question or suggestion', computers: 'Number of computers', message: 'Your message', send: 'Send',
+      priceTitle: 'Prices in dinars, shown to everyone',
+      priceLead: 'Every plan has the same features. Only the use and the number of computers change.',
+      perYear: 'DZD / year',
+      pTag: 'For most architects',
+      choose: 'Choose this plan',
+      pStudentn: 'Student',
+      pStudentw: 'Architecture and design students, with a student card',
+      pS1: 'One computer',
+      pS2: 'For your studies',
+      pSolon: 'Independent architect',
+      pSolow: 'For those working alone or starting out',
+      pI1: 'One computer, transferable license',
+      pI2: 'Professional use',
+      pI3: 'Or 12,000 DZD once for version 2, no renewal',
+      pOfficen: 'Office',
+      pOfficew: 'For small design offices',
+      pO1: 'Three computers',
+      pO2: 'Professional use',
+      buyTitle: 'Order a license or ask a question',
+      buyLead: 'Send your request: we write back to agree on payment, then send you the activation key.',
+      buy1: 'You deal directly with the developers',
+      buy2: 'The key turns your trial into the full version, no reinstall',
+      buy3: 'Try it first, and pay only if it helps you',
+      kindBuy: 'Buy a license',
+      kindContact: 'Question or suggestion',
+      plan: 'Plan',
+      oStudent: 'Student: 1,900 DZD a year',
+      oSolo: 'Independent: 4,900 DZD a year',
+      oOnce: 'Independent: 12,000 DZD once',
+      oOffice: 'Office, 3 computers: 12,900 DZD a year',
+      message: 'Your message (optional when buying)',
+      send: 'Send',
       devs: 'Abdelmoumen Deghbouche · Wassim Laouissi',
-      gpl: 'Bunyan is based on Sweet Home 3D 7.5 by eTeks (Emmanuel Puybaret) and distributed under the GPL. The source code is available on request to everyone who receives the program.',
-      sending: 'Sending…', required: 'Enter your name and a valid email address.', requiredMsg: 'Enter your name, a valid email address and your message.',
-      rate: 'Too many requests from this connection. Try again in an hour.', network: 'The server does not answer. Check your connection and try again.',
-      ready: 'Thank you! Your download link is valid for 24 hours.', noRelease: 'Thank you! The download is not available yet: we will email you.',
-      download: 'Download Bunyan %v (%s MB)', sent: 'Thank you, your message is sent. We answer by email.',
-      title: 'Bunyan · Architectural design in your language'
+      credits: 'Bunyan 2 uses open source components from 3D New Era AI (MIT or Apache 2.0 license), Poly Haven models and ambientCG materials (CC0).',
+      old: 'Using Bunyan 7.5? It is based on Sweet Home 3D by eTeks and distributed under the GPL; its source code is available on request. Its guides:',
+      sending: 'Sending…',
+      required: 'Enter your name and a valid email address.',
+      requiredMsg: 'Enter your name, a valid email address and your message.',
+      rate: 'Too many requests from this connection. Try again in an hour.',
+      network: 'The server does not answer. Check your connection and try again.',
+      ready: 'Thank you! Your download link is valid for 24 hours.',
+      noRelease: 'Thank you, you are on the list. We are preparing the Bunyan 2 installer and will email you the link.',
+      download: 'Download Bunyan %v (%s MB)',
+      sent: 'Thank you, your message is sent. We answer by email.',
+      title: 'Bunyan 2 · From plan to elevations and sections'
     },
     ar: {
       sending: 'جارٍ الإرسال…', required: 'اكتب اسمك وبريدًا إلكترونيًا صحيحًا.', requiredMsg: 'اكتب اسمك وبريدًا إلكترونيًا صحيحًا ورسالتك.',
       rate: 'طلبات كثيرة من هذا الاتصال. أعد المحاولة بعد ساعة.', network: 'الخادم لا يجيب. تحقّق من اتصالك وأعد المحاولة.',
-      ready: 'شكرًا! رابط التحميل صالح لمدة 24 ساعة.', noRelease: 'شكرًا! التحميل غير متاح بعد، وسنراسلك.',
+      ready: 'شكرًا! رابط التحميل صالح لمدة 24 ساعة.', noRelease: 'شكرًا، تم تسجيلك. نجهّز مثبّت بُنيان 2، وسنرسل لك الرابط عبر البريد الإلكتروني.',
       download: 'حمّل بُنيان %v (%s ميغابايت)', sent: 'شكرًا، وصلت رسالتك. سنجيبك عبر البريد الإلكتروني.',
-      altMain: 'نافذة بُنيان الرئيسية: مخطط بيت وعرض ثلاثي الأبعاد', altSection: 'مقطع ثلاثي الأبعاد لبيت في بُنيان',
-      altReport: 'تقرير المشروع في بُنيان مع الكميات والتكاليف', altOsm: 'حيّ مستورد من OpenStreetMap بثلاثة أبعاد',
-      altVisit: 'زيارة افتراضية لغرفة الجلوس'
+      altMain: 'نافذة بُنيان 2: نموذج ثلاثي الأبعاد لمدرسة', altElevations: 'لوحة واجهات خرجت من بُنيان 2',
+      altSections: 'لوحة مقاطع بالمناسيب والأبعاد', altPlan: 'لوحة المخطط مع الإطار',
+      altKitchen: 'مطبخ ثلاثي الأبعاد', altArches: 'أقواس ثلاثية الأبعاد'
     }
   };
 
@@ -136,6 +262,10 @@
     if (link.dataset.version) {
       link.textContent = downloadLabel(link.dataset.version, link.dataset.size);
     }
+    // The Arabic version of the video has Arabic captions, the other one has none
+    var video = document.getElementById('demo');
+    var source = 'media/bunyan2-' + (lang === 'ar' ? 'ar' : 'en') + '.mp4';
+    if (video.getAttribute('src') !== source) { video.src = source; }
     try { localStorage.setItem('bunyan-lang', lang); } catch (e) { /* private mode */ }
   }
 
@@ -207,10 +337,11 @@
       fail(form.querySelector('.status'), 'required');
       return;
     }
-    send(form, '/v1/signup', { name: name, email: email, phone: form.elements.phone.value.trim() }, function (answer, status) {
+    send(form, '/v1/signup', { name: name, email: email, phone: form.elements.phone.value.trim(), product: 'bunyan2' }, function (answer, status) {
       status.className = 'status ok';
       var link = form.querySelector('.download-link');
-      if (answer.download) {
+      // The server may still hold the 7.5 installer: this page only offers Bunyan 2
+      if (answer.download && /^2\./.test(answer.version)) {
         status.textContent = t('ready');
         link.href = SERVER + answer.download;
         link.dataset.version = answer.version;
@@ -224,20 +355,39 @@
     });
   });
 
-  document.getElementById('contact').addEventListener('submit', function (event) {
+  // Pricing buttons choose their plan in the order form; the plan only shows when buying
+  var PLANS = { pStudent: 'Student 1900 DZD/year', pSolo: 'Independent 4900 DZD/year',
+    pOnce: 'Independent 12000 DZD once', pOffice: 'Office 3 PC 12900 DZD/year' };
+  var contact = document.getElementById('contact');
+
+  function kindOf() { return contact.querySelector('input[name=kind]:checked').value; }
+
+  function showPlan() { contact.querySelector('.buy-only').hidden = kindOf() !== 'buy'; }
+
+  Array.prototype.forEach.call(contact.querySelectorAll('input[name=kind]'), function (radio) {
+    radio.addEventListener('change', showPlan);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-plan]'), function (button) {
+    button.addEventListener('click', function () {
+      contact.querySelector('input[value=buy]').checked = true;
+      contact.elements.plan.value = button.getAttribute('data-plan');
+      showPlan();
+    });
+  });
+
+  contact.addEventListener('submit', function (event) {
     event.preventDefault();
     var form = event.target;
     var name = form.elements.name.value.trim();
     var email = form.elements.email.value.trim();
     var message = form.elements.message.value.trim();
-    if (!name || !EMAIL.test(email) || !message) {
-      fail(form.querySelector('.status'), 'requiredMsg');
+    var kind = kindOf();
+    if (!name || !EMAIL.test(email) || (kind !== 'buy' && !message)) {
+      fail(form.querySelector('.status'), kind === 'buy' ? 'required' : 'requiredMsg');
       return;
     }
-    var kind = form.querySelector('input[name=kind]:checked').value;
-    var computers = form.elements.computers.value;
-    if (kind === 'buy' && computers) {
-      message = '[' + computers + ' PC] ' + message;
+    if (kind === 'buy') {
+      message = ('[Bunyan 2: ' + PLANS[form.elements.plan.value] + '] ' + message).trim();
     }
     send(form, '/v1/contact', { kind: kind, name: name, email: email, phone: form.elements.phone.value.trim(), message: message },
       function (answer, status) {

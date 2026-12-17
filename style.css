@@ -40,6 +40,26 @@ p { margin: 0; }
 .skip:focus { top: 16px; }
 :focus-visible { outline: 3px solid var(--brass); outline-offset: 2px; }
 
+/* Bunyan 2: honest list, plans */
+.honest { max-width: 60em; }
+.showcase .showcase-grid { margin-top: 40px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 48px; align-items: stretch; }
+.plan { display: flex; flex-direction: column; align-items: flex-start; background: var(--white); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 32px 24px 24px; }
+.plan-main { border: 2px solid var(--navy-600); }
+.plan h3 { font-size: 22px; }
+.plan .badge { direction: inherit; font-family: var(--body); font-size: 13px; letter-spacing: 0; }
+.plan .who { color: var(--ink-soft); font-size: 15px; margin-top: 4px; }
+.plan .price { margin-top: 20px; color: var(--ink-soft); }
+.plan .price b { font: 700 38px/1.1 var(--head); color: var(--navy-800); }
+.plan .checks { margin: 20px 0 28px; }
+.plan .btn { margin-top: auto; width: 100%; }
+.form select { font: 16px/1.5 var(--body); padding: 11px 14px; border: 1px solid #cfc5b3; border-radius: 10px; background: #fff;
+  color: var(--ink); width: 100%; min-height: 48px; }
+.gpl p + p { margin-top: 8px; }
+.gpl a { color: #e3ebf5; }
+
 /* Buttons */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 24px;
   border-radius: 999px; border: 1px solid transparent; font: 600 16px/1.2 var(--body); text-decoration: none; cursor: pointer;
@@ -129,21 +149,13 @@ p { margin: 0; }
 .form .hp { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .kinds { border: 0; padding: 0; margin: 0; display: flex; gap: 8px; }
 .form .kinds label { display: flex; align-items: center; gap: 8px; flex: 1; border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; cursor: pointer; font-weight: 600; }
+.form .kinds input { width: auto; flex: none; }
 .form .kinds label:has(input:checked) { border-color: var(--navy-600); background: var(--navy-100); }
 .privacy { font-size: 13px; color: var(--ink-soft); line-height: 1.55; }
 .status { font-size: 15px; min-height: 1.5em; }
 .status.ok { color: #1d6b3a; }
 .status.error { color: #a12a2a; }
 .download-link { min-height: 56px; font-size: 17px; }
-
-.guides { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; }
-.guide { display: grid; gap: 4px; text-decoration: none; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
-  padding: 24px; padding-inline-start: 72px; position: relative; color: var(--ink); transition: border-color .15s, transform .15s; }
-.guide:hover { border-color: var(--navy-600); transform: translateY(-2px); }
-.guide::before { content: "PDF"; position: absolute; inset-inline-start: 20px; top: 24px; width: 36px; height: 44px; border-radius: 4px;
-  background: var(--navy-800); color: var(--brass); font: 700 10px/44px Consolas, monospace; text-align: center; }
-.guide b { font-family: var(--head); font-size: 18px; color: var(--navy-800); }
-.guide span { font-size: 14px; color: var(--ink-soft); }
 
 .foot { background: var(--navy-900); color: #b9c4d3; padding: 48px 0; font-size: 14px; }
 .foot-grid { display: grid; grid-template-columns: auto 1fr auto; gap: 32px; align-items: center; }
@@ -154,7 +166,8 @@ p { margin: 0; }
 @media (max-width: 980px) {
   .nav { display: none; }
   .hero-grid, .form-grid, .video-grid, .showcase-grid { grid-template-columns: 1fr; gap: 40px; }
-  .features, .guides { grid-template-columns: 1fr 1fr; }
+  .features { grid-template-columns: 1fr 1fr; }
+  .plans { grid-template-columns: 1fr; }
   .float-card { width: 40%; bottom: -32px; inset-inline-start: -8px; }
   .window { transform: none; }
 }
@@ -169,10 +182,10 @@ p { margin: 0; }
   .facts { gap: 16px; }
   .facts b { font-size: 26px; }
   .band { padding: 64px 0; }
-  .features, .guides { grid-template-columns: 1fr; }
+  .features { grid-template-columns: 1fr; }
   .card { padding: 24px 20px; }
   .kinds { flex-direction: column; }
   .foot-grid { grid-template-columns: 1fr; }
   .hero-actions .btn { width: 100%; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .guide { transition: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
